@@ -305,6 +305,7 @@ sv_cheats 1
 sm_routecalc_debug 1
 gt_texturebug_debug 0
 gt_texturebug_keys 1
+gt_invalidate_jumpstats 0
 EOF
 fi
 
