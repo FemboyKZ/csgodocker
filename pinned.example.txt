@@ -10,20 +10,20 @@
 #
 # If the pinned version isn't installed it is downloaded on the next poll, which does cause one restart onto it.
 
-# mm mmsource-1.12.0-git1226-linux
-# sm sourcemod-1.12.0-git7253-linux
+# mm mmsource-1.12.0-git1231-linux
+# sm sourcemod-1.12.0-git7264-linux
 
-# movementapi 2.5.0
-# gokz 3.7.0
-# mhud v3.0.10
+# movementapi 2.5.4-FKZ
+# gokz 3.8.0-FKZ-2
+# mhud v3.0.11
 # autorestart 2.0.0
-# fkz-api 2.3.7
-# miss 1.0.3
-# bsppeek 1.6.2
+# fkz-api 2.3.8
+# miss 1.0.7
+# bsppeek 1.8.2
 # routecalc 0.7.4
 # routecalc-ext 0.7.4
-# steamworks v1.2.168
-# sbpp 1.8.4
+# steamworks v1.2.167
+# sbpp 2.2.3
 
 # kzserveradvisor 1.2.0
 
@@ -34,10 +34,10 @@
 # globalapi 2.1.0
 # itemcrashfix 0.1
 # itstoodark 1.0
-# antifun 1.0.0
+# antifun 1.1.0
 # showtriggers v1.0.0
 
-# whitelist 1.6.0
+# whitelist 1.6.2
 # morestats v3.1.3
 # gokzdiscord v0.2.2
 # json 1.1.6
@@ -48,18 +48,16 @@
 
 # nolobbyreservation v0.0.1
 # showpos v0.0.2
-# demofix v1.0
-# multiappid v1.0.1
+# multiappid v1.0.2
 # scoreboardtimer 0.05
-# nms v1.0.1
 # nightvision 1.0.1
 
 # ztopwatch v1.0.3
 # distbug v2.0.2
-# vanillatier v1.0.4
+# vanillatier v1.0.5
 
 # ptah v1.1.4
 # weapons v1.7.8
 # gloves v1.0.5
 
-# cfg 589a7d1ef23baf7f19f46397af7e2f8659533c61
+# cfg 4b916c81f0cadf6e36d0ae327707c162ca313b15
