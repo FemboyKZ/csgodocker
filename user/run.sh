@@ -267,6 +267,11 @@ sv_lan 0
 sv_region -1
 sv_tags "$TAGS"
 
+sv_allowupload 0
+sv_allowdownload 0
+cl_allowdownload 0
+cl_allowupload 0
+
 sv_downloadurl "$FASTDL_URL"
 sv_pure 0
 sv_pure_kick_clients 0
